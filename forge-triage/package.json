@@ -1,0 +1,11 @@
+{
+  "name": "ticket-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@forge/api": "latest",
+    "@forge/bridge": "latest",
+    "@forge/react": "latest",
+    "react": "^18.3.1"
+  }
+}
